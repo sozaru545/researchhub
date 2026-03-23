@@ -1,0 +1,7 @@
+<div class="container">
+  <h2>{{ projectId ? 'Edit Project' : 'Create Project' }}</h2>
+  <input [(ngModel)]="title" placeholder="Project Title" />
+  <textarea [(ngModel)]="description" placeholder="Project Description"></textarea>
+  <input [(ngModel)]="researchField" placeholder="Research Field" />
+  <button (click)="saveProject()">Save</button>
+</div>

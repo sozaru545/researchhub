@@ -1,0 +1,15 @@
+<div class="container" *ngIf="project">
+  <h2>{{ project.title }}</h2>
+  <p>{{ project.description }}</p>
+  <p><strong>Field:</strong> {{ project.researchField }}</p>
+
+  <a [routerLink]="['/artifacts/new', project._id]">Add Artifact</a>
+
+  <h3>Artifacts</h3>
+  <div *ngFor="let artifact of artifacts" class="card">
+    <h4>{{ artifact.title }}</h4>
+    <p>{{ artifact.description }}</p>
+    <a [routerLink]="['/artifacts/edit', artifact._id]">Edit</a>
+    <button (click)="deleteArtifact(artifact._id)">Delete</button>
+  </div>
+</div>
